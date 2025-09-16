@@ -860,7 +860,7 @@ class VideoCutter(QWidget):
                     else:
                         mo = self.project_files[project_type].match(line)
                         if mo:
-                            start, stop, _, chapter = mo.groups()
+                            start, stop, chapter = mo.groups()
                             clip_start = self.delta2QTime(float(start))
                             clip_end = self.delta2QTime(float(stop))
                             clip_image = self.captureImage(self.currentMedia, clip_start)
